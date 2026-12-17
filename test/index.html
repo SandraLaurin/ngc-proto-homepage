@@ -1701,7 +1701,7 @@ button{font-family:inherit}
           <button type="button" role="radio" aria-checked="false" data-g="3">Plus de 10 tonnes de CO₂e/an</button>
           <button type="button" role="radio" aria-checked="false" data-g="4">Aucune idée&nbsp;!</button>
         </div>
-        <p class="av-fb" id="av-fb1" aria-live="polite">Faites un pronostic, il n’y a pas de mauvaise réponse.</p>
+        <p class="av-fb" id="av-fb1" aria-live="polite">Faites un pronostic, vous aurez la réponse à la fin du calcul.</p>
       </div>
       <div class="av-step" id="av-s2" hidden>
         <div style="display:flex;flex-direction:column;gap:8px"><h1 class="av-q">Quelle action laisse la trace la plus profonde&nbsp;?</h1><p class="av-ctx">Chaque action du quotidien émet du CO₂e et laisse une trace sur le climat, certaines plus profondes que d’autres.</p></div>
@@ -4310,7 +4310,7 @@ button{font-family:inherit}
     document.querySelectorAll('#av-s2 [data-p]').forEach(function (b) { b.setAttribute('aria-checked', String(Number(b.dataset.p) === av.p)); });
     var f1 = $('av-fb1'), f2 = $('av-fb2');
     f1.classList.toggle('on', !!av.g); f2.classList.toggle('on', !!av.p);
-    f1.innerHTML = av.g ? '<strong>C’est noté&nbsp;!</strong> Pour info, l’empreinte moyenne des participants est de <strong>7,9&nbsp;tonnes de CO₂e</strong> par an. Le test vous dira où vous vous situez vraiment.' : 'Faites un pronostic, il n’y a pas de mauvaise réponse.';
+    f1.innerHTML = av.g ? '<strong>C’est noté&nbsp;!</strong> Pour info, l’empreinte moyenne des participants est de <strong>7,9&nbsp;tonnes de CO₂e</strong> par an. Le test vous dira où vous vous situez vraiment.' : 'Faites un pronostic, vous aurez la réponse à la fin du calcul.';
     f2.innerHTML = av.p ? '<strong>Bonne intuition&nbsp;?</strong> Le test vous montre la répartition réelle de votre empreinte, poste par poste, en 10 minutes.' : 'Choisissez la trace qui vous semble la plus profonde.';
   }
   $('s-avant').addEventListener('click', function (e) {
